@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<!--
+    Anything you put in between the double-dash arrow symbols shown around
+    this block of text is designated a 'comment' intended for human coders
+    and ignored by the computer. The top "<!DOCTYPE html>" line of code 
+    declares that this text file is to be interpreted as HTML code.
+-->
+
+<html lang=en>
+<!--
+    This opening tag marks the start of the html code.  Everything below
+    until the </html> closing tag is part of this element. "lang" is an
+    attribute defining the language of the website. The value "en" 
+    indicates this site is written in English. We indent the content
+    inside an element to make it easier for people to read and understand.
+-->
+
+    <head>
+    <!--Code *about* the website, NOT displayed in the browser window.-->
+
+        <meta charset="UTF-8"> <!--Sets site to use standard characters.-->
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Sizes your site to the visitor's screen size -->
+
+        <meta name="author" content="Emmily Mercado">
+        <!--
+            Some tags like "meta" are self-closing. They have "attributes" 
+            but no inner content and they don't need or use a closing tag.
+        -->
+
+        <title>Emmily's BlackBox Project</title>
+        <!--The 'title' is what's displayed in the browser tab.-->
+
+        <link rel="stylesheet" href="style.css">
+        <!--
+            HTML (HyperText Markup Language) code is for the website 
+            content. CSS (Cascading Style Sheets) code is for the website 
+            style. The line above tells the browser the file location and 
+            file name to find this code that you'll write/edit there.
+        -->
+
+        <link rel="icon" type="image/png" href="Favicon.png">
+        <!--
+            When you make a favicon, export/name it exactly favicon.png
+            and upload to the top level of your repo, then this line of
+            code will use it as your site icon in the browser tab.
+        -->
+
+    </head>
+
+    <body> <!--Everything to be displayed in the browser window.-->
+
+        <!-- all of the code you have written so far gets pasted in here -->
+
+
+
+
+<h1>Black Box Investigation</h1>
+<p style="background-color: #EEEEAE; padding: 15px; border-radius: 6px;">
+  In the beginning of Freshman year in September- first week of class- we started to learn about the black box and started to ask questions about it. In our wonder, he eventually told us about the Black Box Project we would be doing for a bit. By the time it was the third or so week of school, we had started to plan out our builds and get in our groups. We then got to work when we got the go-ahead.
+</p>
+
+<h2>Claim</h2>
+<p style="background-color: #9BBF95; padding: 15px; border-radius: 6px;"> 
+There is not a sponge inside the mystery black box because the water came out fast.</p>
+
+<h2>Evidence</h2>
+	<p style="background-color: #EEEEAE; padding: 15px; border-radius: 6px;">
+My group started this project by adding water into Mr. Sinusas' black box and recording our results. We realized that the box has different results every time we pour water in it. We tested it about 10 times and every time and it was never the same measurement as others. We the concocted a plan and made it work. </p>
+	
+<img src="media/IMG_0447.JPG" width="400" alt="A picture of me cutting a tube to add to our model">
+
+	<p style="background-color: #9BBF95; padding: 15px; border-radius: 6px;"> 
+My group decided to make a box with a total of 3 cups. One to catch the water, one with the sponge, and one to let the water exit. We decided to make this design because we thought it would work the best. We built the model following the sketch Emma made- the design we used. When our time was up, we didn't have enough time to fully build it so we had to wing it. When we tested it out it kind of worked and was similar, but not exactly it.</p>
+
+<img src="media/HA.JPG" width="400" alt="A picture of the chart we made with our data">
+
+	<h3> Materials </h3>
+<ul>	<li> Tubes </li>
+	<li> Cups </li>
+	<li> Cardboard </li>
+	<li> Hot Glue </li>  </ul>
+
+
+<h2>Reasoning</h2>
+	<p style="background-color: #EEEEAE; padding: 15px; border-radius: 6px;"> 
+Text here
+</p>
+
+<Table>	
+<tr>	<tr>
+	<th>Water Input (mL)</th>
+	<th>Water Output (mL)</th>
+	<th>Water 'Stored' This Trail</th>
+	<th>Running Total of Water 'Stored'</th>
+</tr>
+<tr>
+	<td>1000</td>
+	<td>1540</td>
+	<td>-540</td>
+	<td>920</td>
+		
+</tr>
+<tr>
+	<td>1000</td>
+	<td>1730</td>
+	<td>-730</td>
+	<td>190</td>
+</tr>
+<tr>
+	<td>1000</td>
+	<td>660</td>
+	<td>340</td>
+	<td>530</td>
+</tr>
+</table>
+<img src="media/IMG_0605.JPG" width="400" alt="A picture of the box right after our tests.">
+<!-- Loads the 3D viewer from the web -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+
+<!-- Your scene: drag to spin, scroll to zoom -->
+<model-viewer id="scene" src="media/model.glb"
+    alt="My 3D scene of the black box"
+    camera-controls autoplay shadow-intensity="0.6">
+</model-viewer>
+
+<!-- Pauses the animation, or plays it again -->
+<button onclick="const m = document.getElementById('scene'); m.paused ? m.play() : m.pause();">
+    Play / Pause
+</button>
+<video controls autoplay muted loop playsinline>
+    <source src="media/animation.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+<img src="media/diagram.gif" alt="Animated diagram of what happens inside my black box">
+    </body>
+</html>

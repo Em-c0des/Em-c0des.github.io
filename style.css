@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Gothic:wdth@87.5&family=Unkempt:wght@400;700&display=swap');
+/* 1. The fonts: Google Fonts → pick a heading font AND a body font → "Get embed code" → @import.
+      Paste its @import line above (it must stay the FIRST line of the file),
+      then put each font's name in --heading-font and --body-font below. */
+
+/* 2. Your palette: replace these with your Adobe Color hex codes. */
+:root {
+    --background: #4B6643;   /* the page */
+    --text:       #041C00;   /* writing */
+    --accent:     #CCCC57;   /* headings, links, etc. */
+
+    --heading-font: "Montenegrin Gothic One", serif;  /* REPLACE: your heading font, from Google Fonts */
+    --body-font:    "Unkempt", cursive;      /* your body font, from Google Fonts */
+}
+
+/* 3. Below here, use the names: no hex codes, no font names. */
+body {
+    max-width: 800px;  /* a readable line length */
+    margin: auto;      /* centred in the window */
+    padding: 20px;     /* never touching the edges */
+    background-color: var(--background);
+    color: var(--text);
+    font-family: var(--body-font);
+}
+
+h1, h2, h3, h4 {
+    color: var(--accent);
+    font-family: var(--heading-font);
+}
+
+h1 {
+    font-size: 45px;
+}
+
+h2 {
+    font-size: 35px;
+}
+
+h3 {
+    font-size: 25px;
+}
+
+a {
+    color: var(--accent);
+}
+
+a:hover {
+    color: var(--text);  /* changes color when your pointer's over it */
+}
+
+img {
+    max-width: 100%;   /* photos shrink to fit the page */
+}
+table, th, td {
+  border: 1px solid;
+    border-collapse: collapse;
+  padding: 10px;
+   background-color: #9BBF95;
+}
+img {
+  border: 5px solid #959921;
+}
+ul {
+  background: #016600;
+  padding: 20px;
+}
+/* Target the list items inside your green box */
+.materials-box ul li {
+  background-color: #a3c99a; /* Light green bar */
+  color: #143601;            /* Dark green or black text so it's readable */
+  padding: 6px 12px;
+  margin-bottom: 8px;
+}
+ul li {
+  background: #9BBF95;
+  color: #041C00;
+  margin: 5px;
+  text-indent: 25px;
+}
+/* The 3D viewer's size and the color behind your scene */
+model-viewer {
+    width: 100%;
+    height: 480px;
+    background-color: var(--background)
+}
+/* Videos fit the page, like your images */
+video {
+    max-width: 100%;
+}
